@@ -1,0 +1,171 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 120 25% 97%;
+    --foreground: 120 30% 10%;
+
+    --card: 0 0% 100%;
+    --card-foreground: 120 30% 10%;
+
+    --popover: 0 0% 100%;
+    --popover-foreground: 120 30% 10%;
+
+    --primary: 142 76% 36%;
+    --primary-foreground: 0 0% 100%;
+    --primary-50: 140 76% 97%;
+    --primary-100: 142 75% 90%;
+    --primary-200: 142 72% 78%;
+    --primary-300: 142 69% 65%;
+    --primary-400: 142 76% 48%;
+    --primary-500: 142 76% 36%;
+    --primary-600: 142 76% 26%;
+    --primary-700: 142 80% 20%;
+    --primary-800: 142 80% 15%;
+    --primary-900: 142 85% 10%;
+
+    --secondary: 130 20% 92%;
+    --secondary-foreground: 130 25% 15%;
+
+    --muted: 130 10% 94%;
+    --muted-foreground: 130 10% 40%;
+
+    --accent: 142 40% 92%;
+    --accent-foreground: 142 50% 15%;
+
+    --destructive: 0 84.2% 60.2%;
+    --destructive-foreground: 0 0% 98%;
+
+    --border: 130 15% 90%;
+    --input: 130 15% 90%;
+    --ring: 142 76% 36%;
+
+    --radius: 0.5rem;
+
+    --sidebar: 142 60% 15%;
+    --sidebar-foreground: 0 0% 100%;
+    --sidebar-primary: 142 76% 48%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 142 60% 22%;
+    --sidebar-accent-foreground: 0 0% 100%;
+    --sidebar-border: 142 55% 22%;
+    --sidebar-ring: 142 76% 48%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground font-sans;
+  }
+}
+
+@layer components {
+  .metric-card {
+    @apply bg-white rounded-2xl p-4 shadow-card border border-slate-100;
+  }
+
+  .metric-value {
+    @apply text-2xl font-bold text-foreground mt-2;
+  }
+  
+  .metric-label {
+    @apply text-sm text-muted-foreground;
+  }
+  
+  .tier-badge {
+    @apply text-xs font-semibold px-2 py-1 rounded-full;
+  }
+  
+  .tier-1 {
+    @apply bg-emerald-100 text-emerald-700;
+  }
+  
+  .tier-2 {
+    @apply bg-amber-100 text-amber-700;
+  }
+  
+  .tier-3 {
+    @apply bg-red-100 text-red-700;
+  }
+  
+  .status-badge {
+    @apply text-xs font-semibold px-2 py-1 rounded-full;
+  }
+  
+  .status-onTrack {
+    @apply bg-emerald-100 text-emerald-700;
+  }
+  
+  .status-delayed {
+    @apply bg-amber-100 text-amber-700;
+  }
+  
+  .status-defaulted {
+    @apply bg-red-100 text-red-700;
+  }
+  
+  .deal-card {
+    @apply bg-white rounded-2xl p-4 shadow-card border border-slate-100 hover:shadow-soft transition-shadow;
+  }
+  
+  .verified-badge {
+    @apply inline-flex items-center bg-emerald-100 text-emerald-800 text-xs font-medium px-2.5 py-0.5 rounded-full;
+  }
+  
+  .loan-type-badge {
+    @apply inline-flex items-center text-xs font-medium px-2.5 py-0.5 rounded-full;
+  }
+  
+  .loan-type-invoice {
+    @apply bg-green-100 text-green-800;
+  }
+  
+  .loan-type-warehouse {
+    @apply bg-emerald-100 text-emerald-800;
+  }
+
+  /* Hide scrollbar for Chrome, Safari and Opera */
+  .hide-scrollbar::-webkit-scrollbar {
+    display: none;
+  }
+
+  /* Hide scrollbar for IE, Edge and Firefox */
+  .hide-scrollbar {
+    -ms-overflow-style: none;  /* IE and Edge */
+    scrollbar-width: none;  /* Firefox */
+  }
+}
+.text-sm {
+  font-size: 0.875rem;
+  line-height: 1.25rem;
+}
+.text-agricred-green-dark {
+  --tw-text-opacity: 1;
+  color: rgb(46 125 50 / var(--tw-text-opacity, 1));
+}
+.bg-agricred-green-light {
+  --tw-bg-opacity: 1;
+  background-color: rgb(232 245 233 / var(--tw-bg-opacity, 1));
+}
+.hover\:text-agricred-green-dark:hover {
+  --tw-text-opacity: 1;
+  color: rgb(46 125 50 / var(--tw-text-opacity, 1));
+}
+.dealdetail svg{
+  color: green;
+    background: #e8f5e9;
+    border-radius: 50%;
+    padding: 4px;
+}
+.dealdetail p{
+ font-size: 15px;
+}
